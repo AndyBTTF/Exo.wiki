@@ -1,1 +1,1 @@
-> Exo is a space-travel / "techy" mod for Minecraft 1.11.2
+> Please read before you ask questions.
