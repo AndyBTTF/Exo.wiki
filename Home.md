@@ -1,4 +1,4 @@
-### Welcome to the Wiki.
+# Welcome to the Wiki.
 
-# Use the resources to the side to navigate the page >
+### Use the resources to the side to navigate the page >
 
