@@ -1,3 +1,7 @@
 # The Basics
 
-## https://github.com/AndyBTTF/Exo/wiki/_new#Starting off.
+## Starting off.
+
+* Starting off in Exo can be rough.
+
+To get started, craft yourself a simple lil' telescope.
